@@ -1,0 +1,24 @@
+# Env files with API keys
+.env 
+.env.*
+secret.json
+
+#Virtual environment
+venv/
+env/
+
+#Model files and data
+*.pkl
+*.pth
+*.bin
+models/
+data/
+
+# Python 
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/  
+
